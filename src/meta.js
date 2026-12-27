@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Borolok say and look like
 const TOWN = { r: 'চট্টগ্রাম', g: 'সিলেট', y: 'কক্সবাজার', b: 'খুলনা', o: 'রংপুর', p: 'গুলশান' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'board', motif: 'coins', start: 'ব্যবসা শুরু', line: 'জমি কেনো, দালান তোলো, সবচেয়ে বড়লোক হও', vars: { hot: '#f0c14a', ink: '#1d1400', r: '2px', skew: '0deg', track: '.01em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffd75a', glow: [1, 0.72, 0.2], core: [1, 0.92, 0.6] },
   key: 'borolok', tag: 'BOROLOK', top: 'BUY · BUILD · RENT', piece: 'টাকা',
   showcase: [['r', '280'], ['g', '180'], ['y', '240'], ['b', '140'], ['o', '100'], ['p', '320'], ['r', '350'], ['g', '200'], ['b', '160'], ['x', 'back']],
   toss: [['r', '280'], ['g', '180'], ['y', '240'], ['b', '140'], ['o', '100'], ['p', '320'], ['r', '350'], ['g', '200']],
